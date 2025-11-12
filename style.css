@@ -1,0 +1,10 @@
+body {
+    color: blueviolet;
+    background-color: blue;
+    cursor: crosshair;
+    font-family: cursive;
+}
+
+header, footer {
+    background-color: chartreuse;
+}
